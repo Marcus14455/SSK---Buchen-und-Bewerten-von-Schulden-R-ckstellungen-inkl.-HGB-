@@ -1,0 +1,1 @@
+# SSK---Buchen-und-Bewerten-von-Schulden-R-ckstellungen-inkl.-HGB-
